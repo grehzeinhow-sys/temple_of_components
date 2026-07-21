@@ -1,0 +1,695 @@
+[
+  {
+    "id": 1,
+    "name": "49E (SS49E)",
+    "type": "Датчик Холла",
+    "quantity": 6,
+    "pdf": "SS49E.PDF",
+    "image": "ae9a812ff97143a482843fd5efd2093a.png",
+    "description": "Линейный датчик холла на 5V"
+  },
+  {
+    "id": 2,
+    "name": "814Б",
+    "type": "PNP Транзистор",
+    "quantity": 2,
+    "pdf": "kt814.pdf",
+    "image": "55f44c32d31243df9a6eda441ff28f5f.jpeg",
+    "description": "Комплиментарен к КТ815, 50V, 1.5A, 10W. L."
+  },
+  {
+    "id": 3,
+    "name": "D526-Y",
+    "type": "NPN Транзистор",
+    "quantity": 2,
+    "pdf": "KSD526-D.PDF",
+    "image": "b4597ebd2f6b446585221b747554a7e2.jpg",
+    "description": "Комплементарный к KSB596, 80V, 4A, 30W."
+  },
+  {
+    "id": 4,
+    "name": "K1603 (2SK1603)",
+    "type": "N-E-MOS",
+    "quantity": 1,
+    "pdf": "2SK1603.PDF",
+    "image": "d087e441955e4c6da4036e9015da56b5.jpeg",
+    "description": "L. 3.3V, 2nF, 900V, 2.5A, 40W."
+  },
+  {
+    "id": 5,
+    "name": "c9018",
+    "type": "NPN Транзистор",
+    "quantity": 2,
+    "pdf": "C9018.pdf",
+    "image": "TO-92.jpeg",
+    "description": "1100MHz, 0.4W, 30V, 50mA"
+  },
+  {
+    "id": 6,
+    "name": "КТ326БМ",
+    "type": "PNP Транзистор",
+    "quantity": 3,
+    "pdf": "2t326_kt326.pdf",
+    "image": "0f1ae6f2f7a4449f87069d98e7b5de8d.jpeg",
+    "description": "1.15GHz, 20V, 4V, 50mA, 0.25W"
+  },
+  {
+    "id": 7,
+    "name": "BC548C",
+    "type": "NPN Транзистор",
+    "quantity": 3,
+    "pdf": "BC548C.pdf",
+    "image": "3fa61a030ae2457eb10f7e4ebaec56cd.jpeg",
+    "description": "30V, 0.1A, 0.5W."
+  },
+  {
+    "id": 8,
+    "name": "КТ3102В",
+    "type": "NPN Транзистор",
+    "quantity": 3,
+    "pdf": "3102.pdf",
+    "image": "09a38c224311464e953e720be549f756.jpeg",
+    "description": "30V, 0.1A, 0.25W. hfe 200-500"
+  },
+  {
+    "id": 9,
+    "name": "c9014 (2SC9014)",
+    "type": "NPN Транзистор",
+    "quantity": 3,
+    "pdf": "2SC9014.PDF",
+    "image": "0db899ca3c3e448bbd77b223e334fc87.jpeg",
+    "description": "50V, 5V, 0.1A, 0.45W. hfe 280-1000."
+  },
+  {
+    "id": 10,
+    "name": "КП364Д",
+    "type": "N-E-MOSF",
+    "quantity": 4,
+    "pdf": "kp364.pdf",
+    "image": "71e97c7ed18f49f3866ebd2f718d077b.jpeg",
+    "description": "25V, 30V, 0.2W, 20mA"
+  },
+  {
+    "id": 11,
+    "name": "BC547B",
+    "type": "NPN Транзистор",
+    "quantity": 3,
+    "pdf": "BC547.PDF",
+    "image": "7b46185915264014a2ca29d522a37e71.jpeg",
+    "description": "45V, 6V, 0.5A, 0.625W"
+  },
+  {
+    "id": 12,
+    "name": "КТ325ВМ",
+    "type": "NPN Транзистор",
+    "quantity": 3,
+    "pdf": "2t325_kt325.pdf",
+    "image": "5ea42230ce514b70b15123251f844fe6.jpeg",
+    "description": "15V, 4V, 30mA, 0.225W, 1-1.2GHz"
+  },
+  {
+    "id": 13,
+    "name": "2SD1640",
+    "type": "NPN Транзистор",
+    "quantity": 2,
+    "pdf": "2SD1640.PDF",
+    "image": "950ffc04a92b485ba42592d12860b14d.jpeg",
+    "description": "120V, 5V, 3A, 1.2W"
+  },
+  {
+    "id": 14,
+    "name": "SDM0565R (FSDM0565R)",
+    "type": "PWM регулятор",
+    "quantity": 2,
+    "pdf": "FSDM0565R_14.pdf",
+    "image": "TO-220F-6L_14.jpeg",
+    "description": "Универсальный ШИМ с интегрированным MOSFET. Универсальный."
+  },
+  {
+    "id": 15,
+    "name": "2SK2082",
+    "type": "N-channel MOS-FET",
+    "quantity": 1,
+    "pdf": "2SK2082-01_15.PDF",
+    "image": "TO-3P_15.jpeg",
+    "description": "900V, 9A, 150W, 1.4mOm."
+  },
+  {
+    "id": 16,
+    "name": "S30D40C",
+    "type": "Сдвоенный Диод Шотки",
+    "quantity": 0,
+    "pdf": "S30D40C_16.PDF",
+    "image": "TO-247_16.jpeg",
+    "description": "Низковольтные сдвоенные диоды Шотки, 40V, 15A, "
+  },
+  {
+    "id": 17,
+    "name": "L298N",
+    "type": "Полномостовой драйвер двигателя",
+    "quantity": 1,
+    "pdf": "l298_17.pdf",
+    "image": "Multiwatt15_V_17.jpeg",
+    "description": "Полномостовой драйвер драйвер, 48V, 4A, Logic 1.5V"
+  },
+  {
+    "id": 19,
+    "name": "IRFZ46N",
+    "type": "N-MOSFET",
+    "quantity": 1,
+    "pdf": "infineon-irfz46n-datasheet-en_19.pdf",
+    "image": "TO-220F_19.jpeg",
+    "description": "55V, 53A, 16.5mOm"
+  },
+  {
+    "id": 20,
+    "name": "L297",
+    "type": "Контроллер шагового двигателя",
+    "quantity": 2,
+    "pdf": "l297_20.pdf",
+    "image": "DIP20_20.jpeg",
+    "description": "7V, в пару к L298N"
+  },
+  {
+    "id": 21,
+    "name": "HEF4069UBP",
+    "type": "Логический НЕ",
+    "quantity": 1,
+    "pdf": "HEF4069UB_21.pdf",
+    "image": "SOT27-1_21.jpeg",
+    "description": "6 Логических НЕ на базе полевиков."
+  },
+  {
+    "id": 22,
+    "name": "КР1533ЛН1",
+    "type": "Логические НЕ",
+    "quantity": 3,
+    "pdf": "15331_22.pdf",
+    "image": "SOT27-1_22.jpeg",
+    "description": "6 элементов НЕ, 4,5-5,5V, Logc-level 2.5V"
+  },
+  {
+    "id": 23,
+    "name": "КР155ЛА3",
+    "type": "2И-НЕ",
+    "quantity": 6,
+    "pdf": "k155la3_23.pdf",
+    "image": "SOT27-1_23.jpeg",
+    "description": "4 2И-НЕ, 4,5-5,5V, 1mA, logic-level 2.5V"
+  },
+  {
+    "id": 24,
+    "name": "BA1404",
+    "type": "FM-передатчик",
+    "quantity": 2,
+    "pdf": "ba1404-2_24.pdf",
+    "image": "BA1404_24.jpeg",
+    "description": "FM передатчик."
+  },
+  {
+    "id": 25,
+    "name": "MC2833P",
+    "type": "FM передатчик низкой мощьности",
+    "quantity": 1,
+    "pdf": "MC2833_25.pdf",
+    "image": "MC2833P_25.jpeg",
+    "description": "FM передатчик низкой мощьности"
+  },
+  {
+    "id": 26,
+    "name": "HCF4001BE",
+    "type": "2И-НЕ",
+    "quantity": 1,
+    "pdf": "HCC4000B_26.PDF",
+    "image": "CASE_648.jpeg_26.jpg",
+    "description": "4 2И-НЕ, 3-15V, 10mA, 0.1W"
+  },
+  {
+    "id": 27,
+    "name": "КТ315Б",
+    "type": "NPN Транзистор",
+    "quantity": 3,
+    "pdf": "315_27.pdf",
+    "image": "315_27.jpeg",
+    "description": ""
+  },
+  {
+    "id": 28,
+    "name": "КС215Ж",
+    "type": "Стабилитрон",
+    "quantity": 1,
+    "pdf": "pdf_28",
+    "image": "jpg_28.png",
+    "description": "Стабилитрон 15V"
+  },
+  {
+    "id": 29,
+    "name": "КТ969А",
+    "type": "NPN Транзистор",
+    "quantity": 2,
+    "pdf": "DOC004366008_29.pdf",
+    "image": "TO-126_29.jpeg",
+    "description": "КТ969А (202*г), Транзистор NPN, 0.1А, 250В, h21e =50"
+  },
+  {
+    "id": 30,
+    "name": "1N4148",
+    "type": "Быстрый диод",
+    "quantity": 1,
+    "pdf": "1n4148_30.pdf",
+    "image": "1N4148_30.jpg",
+    "description": "100V, 0.5F"
+  },
+  {
+    "id": 31,
+    "name": "IRFZ46N",
+    "type": "N-MOSFET",
+    "quantity": 1,
+    "pdf": "ds_31.pdf",
+    "image": "Screenshot_20260111_185937_31.png",
+    "description": "55V 53A 4V 407pf "
+  },
+  {
+    "id": 32,
+    "name": "IRF3205(IRF3205PbF)",
+    "type": "P-MOSFET",
+    "quantity": 3,
+    "pdf": "IRF3205_32.pdf",
+    "image": "IRF3205_32.jpg",
+    "description": "55V 110A 5.0V 8mOm 100w"
+  },
+  {
+    "id": 33,
+    "name": "BUT11AI",
+    "type": "NPN Транзистор",
+    "quantity": 1,
+    "pdf": "BUT11AI-1_33.PDF",
+    "image": "BUT11AI_33.jpg",
+    "description": "450V 5A 5V"
+  },
+  {
+    "id": 34,
+    "name": "MBR20100(MBRF20100ct)",
+    "type": "Сдвоенный Диод Шоттки",
+    "quantity": 2,
+    "pdf": "MBR20100CT-D_34.PDF",
+    "image": "MBR20100ct_34.jpg",
+    "description": "20A(10A/1диод) 80v "
+  },
+  {
+    "id": 35,
+    "name": "КТ3102ВМ(КТ3102)",
+    "type": "NPN Транзистор",
+    "quantity": 2,
+    "pdf": "3102_35.pdf",
+    "image": "3102_35.jpg",
+    "description": "20V 10A 5V"
+  },
+  {
+    "id": 36,
+    "name": "C2073(2SC2073)",
+    "type": " NPN Транзистор",
+    "quantity": 1,
+    "pdf": "2SC2073_36.pdf",
+    "image": "2SC2073_36.jpg",
+    "description": "150V 1.5A 5V"
+  },
+  {
+    "id": 37,
+    "name": "SFH615A2(SFH615A)",
+    "type": "оптопара",
+    "quantity": 1,
+    "pdf": "sfh615a_37.pdf",
+    "image": "SFH615a_37.jpg",
+    "description": "INPUT:\r\n6V 2.5A 60V\r\nOUTPUT:\r\n7V 50mA 70V"
+  },
+  {
+    "id": 38,
+    "name": "817B",
+    "type": "оптопара",
+    "quantity": 2,
+    "pdf": "817_UMW__38.pdf",
+    "image": "817B_38.jpg",
+    "description": "INPUT:\r\n6v 50mA \r\nOUTPUT:\r\n35V 100mA"
+  },
+  {
+    "id": 39,
+    "name": "КТ819Г(КТ819Б)",
+    "type": "NPN Транзистор",
+    "quantity": 3,
+    "pdf": "819_39.pdf",
+    "image": "image_39.png",
+    "description": "60V 10A 5V"
+  },
+  {
+    "id": 40,
+    "name": "K3296",
+    "type": "P-MOSFET",
+    "quantity": 1,
+    "pdf": "819_40.pdf",
+    "image": "2sk3296-k3296-to-252-mosfet-transistor-3511107461_40.jpg",
+    "description": "20V 35A 4.5V"
+  },
+  {
+    "id": 41,
+    "name": "STPS20S(STPS20S100C)",
+    "type": "Сдвоенный Диод Шоттки",
+    "quantity": 1,
+    "pdf": "stps20s100c_41.pdf",
+    "image": "STPS20S_41.jpg",
+    "description": "2x10A 100V 0.66V"
+  },
+  {
+    "id": 42,
+    "name": "C1815",
+    "type": "NPN Транзистор",
+    "quantity": 1,
+    "pdf": "C1815_42.PDF",
+    "image": "C1815_42.png",
+    "description": "60V 0.15A 2V "
+  },
+  {
+    "id": 43,
+    "name": "КТ961А",
+    "type": "NPN Транзистор",
+    "quantity": 1,
+    "pdf": "961_43.pdf",
+    "image": "961_43.jpg",
+    "description": "100V 1A 5V"
+  },
+  {
+    "id": 44,
+    "name": "D2SB60",
+    "type": "Диодный мост",
+    "quantity": 1,
+    "pdf": "D2SB60_44.PDF",
+    "image": "D2SB60_44.jpg",
+    "description": "600V 1.5A"
+  },
+  {
+    "id": 45,
+    "name": "L78L05(L7L00)",
+    "type": "Линейный Стабилизатор",
+    "quantity": 1,
+    "pdf": "L78L05_45.PDF",
+    "image": "L78Lo5A_45.png",
+    "description": "5-9V 100mA 5V"
+  },
+  {
+    "id": 46,
+    "name": "TL3842P(TL384x)",
+    "type": "PWM контроллер",
+    "quantity": 1,
+    "pdf": "TL284X_46.PDF",
+    "image": "TL3842P-IC-3673337413_46.jpg",
+    "description": "6.3V 30ma 35V"
+  },
+  {
+    "id": 47,
+    "name": "SUF4007",
+    "type": "Диод ультробыстрый",
+    "quantity": 5,
+    "pdf": "SUF4007_47.pdf",
+    "image": "SUF4007_47.jpg",
+    "description": "Диод ультробыстрый 1А 1000В [DO-213AB.]"
+  },
+  {
+    "id": 48,
+    "name": "L7805CV",
+    "type": "Линейный стабилизатор",
+    "quantity": 1,
+    "pdf": "L7800_48.PDF",
+    "image": "TO-220F_48.jpeg",
+    "description": "Вход: до 35V, Выход: 5V. 0.5A"
+  },
+  {
+    "id": 49,
+    "name": "LM324N",
+    "type": "Оперционный усилитель",
+    "quantity": 2,
+    "pdf": "lm324-n_49.pdf",
+    "image": "lm324n_49.jpeg",
+    "description": "4 шт.\r\n5-30V 1kHz "
+  },
+  {
+    "id": 50,
+    "name": "Трансформатор повышающий",
+    "type": "Трансформатор повышающий",
+    "quantity": 2,
+    "pdf": null,
+    "image": "IMG_20260112_213108_608_50.jpg",
+    "description": "Перв.: 36 Om.\r\nВтор.: 7.6H (9.5 H), 1365 Om\r\nБУ"
+  },
+  {
+    "id": 51,
+    "name": "BTW691200 (BTW69-1200)",
+    "type": "Симистор",
+    "quantity": 1,
+    "pdf": "btw69-1200_51.pdf",
+    "image": "TOP3_51.jpeg",
+    "description": "50A (80mA), 1200V, 8.5mOm"
+  },
+  {
+    "id": 52,
+    "name": "КТ827В",
+    "type": "NPN Транзистор",
+    "quantity": 1,
+    "pdf": "kt872_52.pdf",
+    "image": "-43_-218_52.jpeg",
+    "description": "600V (1200V), 8A (15A), Управление 6V, 10mA.h21э=6, 100W"
+  },
+  {
+    "id": 53,
+    "name": "4N25",
+    "type": "Оптопара",
+    "quantity": 4,
+    "pdf": "4n25_53.pdf",
+    "image": "4N25_53.jpg",
+    "description": "Оптотранзистор, 5V 60ma 0.1W, 70V 50ma 1.5W"
+  },
+  {
+    "id": 54,
+    "name": "КР142 ЕН12А (КРЕН12А)",
+    "type": "Линейный стабилизатор напряжения",
+    "quantity": 1,
+    "pdf": "14212_DataSheet_54.pdf",
+    "image": "TO-220F_54.jpeg",
+    "description": "Регулируемый 1.2V-37V, 1.5A, "
+  },
+  {
+    "id": 55,
+    "name": "D13007K",
+    "type": "NPN Транзистор",
+    "quantity": 2,
+    "pdf": "3DD13007K_55.PDF",
+    "image": "TO-220F_55.jpeg",
+    "description": "8A 400V 80W Упр. 9V 4A"
+  },
+  {
+    "id": 56,
+    "name": "LX8384-00CP",
+    "type": "Линейный регулятор",
+    "quantity": 1,
+    "pdf": "LX8384-XX_56.PDF",
+    "image": "TO-220F_56.jpeg",
+    "description": "Регулируемый, До 1.3V-5V, 5A."
+  },
+  {
+    "id": 57,
+    "name": "BTA12",
+    "type": "Симистор",
+    "quantity": 1,
+    "pdf": "BTA12_57.PDF",
+    "image": "TO-220F_57.jpeg",
+    "description": "Симистор 600V, 12A, 5..50mA"
+  },
+  {
+    "id": 58,
+    "name": "F12C20C",
+    "type": "Диодная сборка",
+    "quantity": 1,
+    "pdf": "F12C20C_58.PDF",
+    "image": "TO-220F_58.jpeg",
+    "description": "200V, 12A, 35nS"
+  },
+  {
+    "id": 59,
+    "name": "КТ829А",
+    "type": "NPN транзистор составной",
+    "quantity": 0,
+    "pdf": "829_59.pdf",
+    "image": "TO-220F_59.jpeg",
+    "description": "8A 100V 60W, h21э=750, Упр. 3V "
+  },
+  {
+    "id": 60,
+    "name": "КТ818Б",
+    "type": "PNP Транзистор",
+    "quantity": 2,
+    "pdf": "818_60.pdf",
+    "image": "TO-220F_60.jpeg",
+    "description": "60V 10A (2V 0.5A) 60W"
+  },
+  {
+    "id": 61,
+    "name": "КТ818Г",
+    "type": "PNP Транзистор",
+    "quantity": 2,
+    "pdf": "818_61.pdf",
+    "image": "TO-220F_61.jpeg",
+    "description": "100V 15A (2V 0.5A) 60W"
+  },
+  {
+    "id": 62,
+    "name": "КТ814Г",
+    "type": "PNP Транзистор",
+    "quantity": 1,
+    "pdf": "814_62.pdf",
+    "image": "TO-126_62.jpeg",
+    "description": "100V 1.5A (5V 0.5A) 10W"
+  },
+  {
+    "id": 63,
+    "name": "КТ815Б",
+    "type": "NPN Транзистор",
+    "quantity": 2,
+    "pdf": "815_63.pdf",
+    "image": "TO-126_63.jpeg",
+    "description": "40V 1.5A (1.2V 50mA)"
+  },
+  {
+    "id": 64,
+    "name": "КТ815В",
+    "type": "PNP Транзистор",
+    "quantity": 2,
+    "pdf": "815_64.pdf",
+    "image": "TO-126_64.jpeg",
+    "description": "60V 1.5A (1.2V 50mA)"
+  },
+  {
+    "id": 65,
+    "name": "КТ969А",
+    "type": "NPN Транзистор",
+    "quantity": 2,
+    "pdf": "KT969_65.pdf",
+    "image": "TO-126_65.jpeg",
+    "description": "250V 0.1A (<=5V 50mA) 1W"
+  },
+  {
+    "id": 66,
+    "name": "SN74HC165N",
+    "type": "Сдвиговый регистр",
+    "quantity": 5,
+    "pdf": "sn74hc165_66.pdf",
+    "image": "image_66.png",
+    "description": "Сдвиговый регистр от 2V-5V 4mA"
+  },
+  {
+    "id": 67,
+    "name": "DSS138",
+    "type": "N-MOSFET",
+    "quantity": 40,
+    "pdf": "BSS138-D_67.PDF",
+    "image": "low_level_converter_67.png",
+    "description": "Плата LC ID 200mA VDS 50V VGS 0.5-1.5V. 3.5Om 20ns VGSS ±20V 300mW."
+  },
+  {
+    "id": 68,
+    "name": "4 Channel IIC I2C",
+    "type": "Level Converter",
+    "quantity": 10,
+    "pdf": "MOSFET-_BSS138____68.pdf",
+    "image": "low_level_converter_68.png",
+    "description": "Двунаправленный конвертер уровня на BSS138"
+  },
+  {
+    "id": 69,
+    "name": "DTM9926",
+    "type": "Dual N-MOSFET",
+    "quantity": 1,
+    "pdf": "DTM9926_69.pdf",
+    "image": "SOIC-8_69.jpeg",
+    "description": "ID 6.6A (30A pulse) VDS 20V VGS(th) 0.6-1.6V RDS(on) 22mΩ@4.5V,6.5A / 30mΩ@2.5V,5.5A Qg 18nC Pd 1.5W SOIC-8."
+  },
+  {
+    "id": 70,
+    "name": "IRF7319",
+    "type": "Dual MOSFET (N-Ch + P-Ch)",
+    "quantity": 2,
+    "pdf": "infineon-irf7319-datasheet-en_70.pdf",
+    "image": "SOIC-8_70.jpeg",
+    "description": "ID 5.8A VDS 30V RDS(on) 29mΩ@10V. P: ID -4.9A VDS -30V RDS(on) 46mΩ@4.5V. VGS ±20V Qg(N) 33nC Qg(P) 14nC."
+  },
+  {
+    "id": 71,
+    "name": "DTM4600",
+    "type": "Dual MOSFET (N-Ch + P-Ch)",
+    "quantity": 0,
+    "pdf": "DTM4600_71.pdf",
+    "image": "SOIC-8_71.jpeg",
+    "description": "ID 8A VDS 30V RDS(on) 16mΩ@10V,6.8A. P: ID -8A VDS -30V RDS(on) 29mΩ@-10V,-8A. VGS ±20V Qg(N) 20nC Qg(P) 63nC Pd 3.2W."
+  },
+  {
+    "id": 72,
+    "name": "RGB Led",
+    "type": "RGB Led",
+    "quantity": 37,
+    "pdf": null,
+    "image": "Arduino-RGB-LED-Pinout_72.jpg",
+    "description": "RGB светодиоды"
+  },
+  {
+    "id": 73,
+    "name": "AP2204",
+    "type": "Линейный регулятор",
+    "quantity": 1,
+    "pdf": "AD8065_8066_73.pdf",
+    "image": "SOT-23-5_73.jpeg",
+    "description": "150mA ULDO REGULATOR 2.3-24V"
+  },
+  {
+    "id": 74,
+    "name": "AD8066",
+    "type": "Сдвоенный Операционный усилитель",
+    "quantity": 1,
+    "pdf": "AD8065_8066_74.pdf",
+    "image": "SOIC-8_74.jpeg",
+    "description": "До 24V 145MHz 35mA"
+  },
+  {
+    "id": 75,
+    "name": "Н/Д",
+    "type": "Фотодиод (приёмник)",
+    "quantity": 2,
+    "pdf": null,
+    "image": "photo_2026-01-19_21-30-18_75.jpg",
+    "description": "Падает сопротивление по мере увеличения потока света."
+  },
+  {
+    "id": 76,
+    "name": "ATMEL 258 24C02N SU27",
+    "type": "EEPROM",
+    "quantity": 1,
+    "pdf": "24C02N_76.pdf",
+    "image": "SOIC-8_71_76.jpeg",
+    "description": "EEPROM ATMEL 258 24C02N SU27\r\n2,7-5,5 V"
+  },
+  {
+    "id": 77,
+    "name": "AO3407A",
+    "type": "P-Channel Enhancement Mode Field Effect Transistor",
+    "quantity": 5,
+    "pdf": "AO3407A_77.PDF",
+    "image": null,
+    "description": "VDS (V) = -30V\r\nID = -4.3A (VGS = -10V)\r\nRDS(ON) < 48mΩ (VGS = -10V)\r\nRDS(ON) < 78mΩ (VGS = -4.5V)"
+  },
+  {
+    "id": 78,
+    "name": "irlml0030trpbf",
+    "type": "N-FET MOSFET",
+    "quantity": 5,
+    "pdf": "infineon-irlml0030-datasheet-en_78.pdf",
+    "image": null,
+    "description": "VDS 30 V\r\nVGS Max ± 20 V\r\nRDS(on) max\r\n(@VGS = 10V) 27 mΩ\r\nRDS(on) max\r\n(@VGS = 4.5V) 40 mΩ"
+  }
+]
